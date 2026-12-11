@@ -1,0 +1,47 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+!/.idea/.gitignore
+!/.idea/checkstyle-idea.xml
+!/.idea/google-java-format.xml
+!/.idea/material_theme_project_new.xml
+!/.idea/misc.xml
+!/.idea/vcs.xml
+!/versions/
